@@ -14,7 +14,6 @@ Sou estudante de Engenharia de Software e estou me preparando para uma oportunid
 - [Site estático na AWS](https://github.com/Efraimlg/AWS-Site-Estatico-AV3) — laboratório acadêmico com S3, EC2, VPC, Application Load Balancer e CloudFormation; inclui relatório e evidências.
 - [Surf Radar](https://github.com/Efraimlg/SurfRadar-Cloud-AV2) — dashboard acadêmico de condições para surfe; [demonstração](https://surf-dashboard.onrender.com/).
 - [Urna Cidadã](https://github.com/Efraimlg/UrnaCidada) — simulador educativo em Java Swing, com persistência via Firestore e modo local; desenvolvido em equipe.
-- [Portfólio pessoal](https://github.com/Efraimlg/portifolio-faculdade) — página pessoal feita com HTML, CSS e JavaScript.
 
 ## Sobre meu momento
 
